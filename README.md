@@ -7,3 +7,9 @@ Building [Divebell](https://github.com/2heal1/divebell) — an extensible toolki
 > **Divebell — Go below the surface.**
 
 [![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/2heal1)
+
+<details>
+<summary>Alipay / 支付宝</summary>
+<br />
+<img src="./assets/alipay.png" width="200" alt="Alipay QR Code" />
+</details>
